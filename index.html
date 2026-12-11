@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nauan Darkhan (@thedarkich) — AI Guardrails, Local LLMs &amp; Systems</title>
+  <meta name="description" content="Nauan Darkhan (Darkich) — Software Engineering at Wuhan University '30, Co-Founder @ Uni Room, ex-ML Engineer @ Top MD Health. Building AI systems with deterministic guardrails, local-first code intelligence, and consumer GPU inference research.">
+  <meta property="og:title" content="Nauan Darkhan (@thedarkich)">
+  <meta property="og:description" content="AI guardrails, local LLMs, and inference systems. 3rd Place FinTechathon 2026 Shenzhen · 1st/2nd ETH Wuhan 2026.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://thedarkich.github.io/">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232ea043'/%3E%3Crect x='6' y='7' width='6' height='6' fill='%230d1117'/%3E%3Crect x='20' y='7' width='6' height='6' fill='%230d1117'/%3E%3Crect x='13' y='13' width='6' height='5' fill='%230d1117'/%3E%3Crect x='9' y='17' width='14' height='6' fill='%230d1117'/%3E%3Crect x='9' y='21' width='4' height='5' fill='%230d1117'/%3E%3Crect x='19' y='21' width='4' height='5' fill='%230d1117'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f7f8fa;
+      --border: #e5e7eb;
+      --border-hover: #cbd5e1;
+      --fg: #0f172a;
+      --fg2: #334155;
+      --muted: #64748b;
+      --accent: #1a7f4f;
+      --accent-soft: #e8f5ee;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", Helvetica, Arial, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0f13;
+        --surface: #11161c;
+        --border: #212830;
+        --border-hover: #364150;
+        --fg: #f0f6fc;
+        --fg2: #c9d1d9;
+        --muted: #8b949e;
+        --accent: #3fb950;
+        --accent-soft: rgba(46, 160, 67, 0.14);
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--fg);
+      font-family: var(--sans);
+      font-size: 15.5px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      padding: 64px 24px 88px;
+    }
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+    header {
+      margin-bottom: 44px;
+    }
+    .eyebrow {
+      font-family: var(--mono);
+      font-size: 12.5px;
+      color: var(--accent);
+      letter-spacing: 0.04em;
+      margin-bottom: 10px;
+    }
+    h1 {
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 1.2;
+      margin-bottom: 12px;
+    }
+    .handle {
+      font-family: var(--mono);
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--muted);
+      margin-left: 8px;
+    }
+    .bio {
+      color: var(--fg2);
+      font-size: 16px;
+      margin-bottom: 18px;
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-family: var(--mono);
+      font-size: 13.5px;
+    }
+    a {
+      color: var(--fg);
+      text-decoration: none;
+      border-bottom: 1px solid var(--border);
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+    a:hover {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+    }
+    section {
+      margin-top: 40px;
+    }
+    h2 {
+      font-family: var(--mono);
+      font-size: 12.5px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+    .grid {
+      display: grid;
+      gap: 12px;
+    }
+    .card {
+      display: block;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+    .card:hover {
+      border-color: var(--border-hover);
+      transform: translateY(-1px);
+    }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 6px;
+    }
+    .card-title {
+      font-weight: 700;
+      font-size: 16px;
+      color: var(--fg);
+    }
+    .badge {
+      font-family: var(--mono);
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+    .card-desc {
+      font-size: 14.5px;
+      color: var(--fg2);
+      margin-bottom: 10px;
+    }
+    .card-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-family: var(--mono);
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .card-links a { color: var(--muted); }
+    .card-links a:hover { color: var(--accent); }
+    .list {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+      font-size: 14.5px;
+      color: var(--fg2);
+    }
+    .list li {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+    .list li:last-child { border-bottom: none; padding-bottom: 0; }
+    .when {
+      font-family: var(--mono);
+      font-size: 12.5px;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+    footer {
+      margin-top: 56px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-family: var(--mono);
+      font-size: 12.5px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="eyebrow">wuhan, china · kk / ru / en / zh</div>
+      <h1>Nauan Darkhan <span class="handle">@thedarkich</span></h1>
+      <p class="bio">
+        Building AI systems with deterministic guardrails — on-chain policy vaults, local-first code intelligence, and consumer GPU inference research. Software Engineering at Wuhan University ('30), Co-Founder at Uni Room, ex-ML Engineer at Top MD Health.
+      </p>
+      <nav class="links">
+        <a href="https://github.com/thedarkich">github</a>
+        <a href="https://www.linkedin.com/in/darkhan-nauan-6b07a8342">linkedin</a>
+        <a href="mailto:oakhinit@gmail.com">oakhinit@gmail.com</a>
+      </nav>
+    </header>
+
+    <section>
+      <h2>Selected Work</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="card-top">
+            <span class="card-title">Foxy · Central Union Bank (fintechathon-agent)</span>
+            <span class="badge">3rd Place · ¥50k · 1,453 Teams</span>
+          </div>
+          <p class="card-desc">
+            Deterministic banking AI across Web and WeChat Mini Program. Qwen3.8 proposes bounded plans; bank code enforces 3-tier policy, SHA-256 slips, integer-fen ledger, and hash-chained audit (0/89 attack bypass vs. 71/89 naive; 65/65 judge tasks). Captain &amp; full-stack lead in the Domestic Chinese AI Track.
+          </p>
+          <div class="card-links">
+            <a href="https://github.com/thedarkich/fintechathon-agent">repo ↗</a>
+            <a href="https://thedarkich.github.io/fintechathon-agent/">48s demo ↗</a>
+            <a href="https://github.com/thedarkich/fintechathon-agent/blob/final/docs/eval/report-ablation.md">ablation report ↗</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="card-title">Countersign</span>
+            <span class="badge">1st Public Goods · 2nd Main · ETH Wuhan</span>
+          </div>
+          <p class="card-desc">
+            AI does the paperwork; the chain holds the purse strings. Invoice AI paired with a BOT Chain Solidity vault enforcing registered vendor payouts, PO budgets, daily caps, duplicate-invoice hashes, and timelocked policy changes (92 Foundry + 239 backend tests).
+          </p>
+          <div class="card-links">
+            <a href="https://github.com/thedarkich/countersign">repo ↗</a>
+            <a href="https://139-180-194-19.sslip.io/#/inbox">live demo ↗</a>
+            <a href="https://scan.bohr.life/address/0x89Ea32CCB3c951ad48a56Dd3A156aeF616bD7C1B">vault contract ↗</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="card-title">codelore</span>
+            <span class="badge">96% vs 16% · 3.7 ms PageRank</span>
+          </div>
+          <p class="card-desc">
+            Local-first grounded code intelligence CLI &amp; minimal TUI desktop app. AST sidecars, 120-word semantic compression, and import-graph PageRank feeding atomic SEARCH/REPLACE patch loops on a single 12 GB consumer GPU — zero cloud, zero Docker, zero vector DB.
+          </p>
+          <div class="card-links">
+            <a href="https://github.com/thedarkich/codelore">repo ↗</a>
+            <a href="https://github.com/thedarkich/codelore/releases">v1.3.0 release ↗</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="card-title">Scale vs. Quantization: Mapping the Memory Wall</span>
+            <span class="badge">25-p IEEE Study · 271 Checks</span>
+          </div>
+          <p class="card-desc">
+            Empirical systems study with Gordei Verbii (SJTU) mapping the GPU/host memory-residency cliff for Llama-3 and Qwen3 decoding across RTX 4060 (8 GB) and RTX 4070 SUPER (12 GB), backed by reproducible stdlib scripts.
+          </p>
+          <div class="card-links">
+            <a href="https://github.com/agwi-lab/Scale-vs-Quantization-Mapping-the-Memory-Wall-on-Consumer-Hardware">repo &amp; paper ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Background</h2>
+      <ul class="list">
+        <li>
+          <span><strong>Wuhan University</strong> — B.Eng. in Software Engineering</span>
+          <span class="when">2026 – 2030</span>
+        </li>
+        <li>
+          <span><strong>Uni Room</strong> (Almaty Hub Incubator) — Co-Founder · 5,000 monthly visitors</span>
+          <span class="when">2025 – Present</span>
+        </li>
+        <li>
+          <span><strong>Top MD Health</strong> (Palo Alto, Remote) — Machine Learning Engineer (ASR &amp; RAG)</span>
+          <span class="when">Jul – Sep 2026</span>
+        </li>
+        <li>
+          <span><strong>FTC Central Asian Regional</strong> — Founder &amp; Captain, 2nd Place</span>
+          <span class="when">Robotics</span>
+        </li>
+      </ul>
+    </section>
+
+    <footer>
+      <span>thedarkich.github.io</span>
+      <span>deterministic by default</span>
+    </footer>
+  </main>
+</body>
+</html>
